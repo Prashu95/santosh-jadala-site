@@ -18,5 +18,3 @@ navigation.addEventListener("click", (event) => {
     navigation.classList.remove("is-open");
   }
 });
-
-document.querySelector("#current-year").textContent = new Date().getFullYear();

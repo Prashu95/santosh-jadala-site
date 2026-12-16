@@ -549,6 +549,13 @@ h1 {
   font-size: 1rem;
 }
 
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
 .button-light {
   color: var(--ink);
   background: #f5f4ed;
@@ -741,6 +748,10 @@ h1 {
   .hero-actions {
     flex-direction: column;
     gap: 1rem;
+  }
+
+  .contact-actions {
+    flex-direction: column;
   }
 
   .hero-index {
